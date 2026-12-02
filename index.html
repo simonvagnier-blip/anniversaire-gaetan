@@ -76,7 +76,8 @@ section{padding:64px 0}
 .pola:nth-child(1){transform:rotate(-2deg)} .pola:nth-child(2){transform:rotate(1.6deg);margin-top:26px}
 .pola:nth-child(3){transform:rotate(1.2deg)} .pola:nth-child(4){transform:rotate(-1.8deg);margin-top:22px}
 .pola:hover{transform:rotate(0) scale(1.02)}
-@media (min-width:820px){.polas{grid-template-columns:repeat(4,1fr);gap:26px}}
+.pola:nth-child(3){grid-column:1/-1;width:62%;justify-self:center}
+@media (min-width:820px){.polas{grid-template-columns:repeat(3,1fr);gap:26px}.pola:nth-child(3){grid-column:auto;width:auto}}
 
 /* RSVP */
 .rsvp{background:var(--sage-soft)}
@@ -159,7 +160,6 @@ textarea{min-height:96px;resize:vertical}
     <h2>Gaëtan en quelques images</h2>
     <p class="lead">Casquette, nœud papillon et sourire en coin.</p>
     <div class="polas">
-      <figure class="pola"><img src="img/costume-1.jpg" alt="Gaëtan en costume" loading="lazy"><figcaption>tiré à quatre épingles</figcaption></figure>
       <figure class="pola"><img src="img/costume-2.jpg" alt="Gaëtan souriant" loading="lazy"><figcaption>en grande forme</figcaption></figure>
       <figure class="pola"><img src="img/a-table.jpg" alt="Gaëtan à table" loading="lazy"><figcaption>en mode star</figcaption></figure>
       <figure class="pola"><img src="img/en-ville.jpg" alt="Gaëtan en ville" loading="lazy"><figcaption>toujours élégant</figcaption></figure>
